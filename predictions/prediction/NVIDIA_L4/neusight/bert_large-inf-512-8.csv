@@ -1,0 +1,80 @@
+Name,OpName,FwOps,BwOps,AccOps,Prev,Next,InputShapes,OutputShape,fw_latency,bw_latency,acc_latency,bwall_latency,e2e_latency
+input_ids,misc,[],[],[],set(),"{'size_', 'getattr_', 'bert_embeddings_word_embedding', 'siz'}",[],"(8, 512)",0.0,0.0,0.0,0.0,0.0
+size,misc,[],[],[],"{""'input_ids""}","{'getite', 'getitem_'}","[(8, 512)]","(1,)",0.0,0.0,0.0,0.0,0.0
+getitem,getitem,"[['MEM', ((1,), (1,))]]",[],[],"{""'size""}","{'expan', 'one'}","[(1,)]","(1,)",2.483526865641276e-08,0.0,0.0,0.0,2.483526865641276e-08
+getitem_1,getitem,"[['MEM', ((1,), (1,))]]",[],[],"{""'size""}","{'getitem_', 'expan', 'ad'}","[(1,)]","(1,)",2.483526865641276e-08,0.0,0.0,0.0,2.483526865641276e-08
+add,misc,[],[],[],"{""'getitem_1""}",{'one'},"[(1,)]","(1,)",0.0,0.0,0.0,0.0,0.0
+getattr_1,misc,[],[],[],"{""'input_ids""}",{'one'},"[(8, 512)]","(1,)",0.0,0.0,0.0,0.0,0.0
+ones,misc,[],[],[],"{""'getitem"", ""'add"", ""'getattr_1""}","{'getitem_', 'dim_', 'di'}","[(1,), (1,), (1,)]","(8, 512)",0.0,0.0,0.0,0.0,0.0
+bert_embeddings_token_type_ids,misc,[],[],[],set(),{'getitem_'},[],"(1, 512)",0.0,0.0,0.0,0.0,0.0
+getitem_2,getitem,"[['MEM', ((1, 512), (1,), (1, 512))]]",[],[],"{""'getitem_1"", ""'bert_embeddings_token_type_ids""}",{'expan'},"[(1, 512), (1,)]","(1, 512)",1.2728075186411539e-05,0.0,0.0,0.0,1.2728075186411539e-05
+expand,misc,[],[],[],"{""'getitem"", ""'getitem_1"", ""'getitem_2""}",{'bert_embeddings_token_type_embedding'},"[(1, 512), (1,), (1,)]","(8, 512)",0.0,0.0,0.0,0.0,0.0
+dim,misc,[],[],[],"{""'ones""}",{'e'},"[(8, 512)]","(1,)",0.0,0.0,0.0,0.0,0.0
+eq,misc,[],[],[],"{""'dim""}",set(),"[(1,)]","(1,)",0.0,0.0,0.0,0.0,0.0
+dim_1,misc,[],[],[],"{""'ones""}",{'eq_'},"[(8, 512)]","(1,)",0.0,0.0,0.0,0.0,0.0
+eq_1,misc,[],[],[],"{""'dim_1""}",set(),"[(1,)]","(1,)",0.0,0.0,0.0,0.0,0.0
+dim_2,misc,[],[],[],"{""'ones""}",{'eq_'},"[(8, 512)]","(1,)",0.0,0.0,0.0,0.0,0.0
+eq_2,misc,[],[],[],"{""'dim_2""}",set(),"[(1,)]","(1,)",0.0,0.0,0.0,0.0,0.0
+getitem_3,getitem,"[['MEM', ((8, 512), (8, 1, 1, 512))]]",[],[],"{""'ones""}",{'t'},"[(8, 512)]","(8, 1, 1, 512)",0.00010172526041666667,0.0,0.0,0.0,0.00010172526041666667
+to,misc,[],[],[],"{""'getitem_3""}",{'su'},"[(8, 1, 1, 512)]","(8, 1, 1, 512)",0.0,0.0,0.0,0.0,0.0
+sub,misc,[],[],[],"{""'to""}",{'mu'},"[(8, 1, 1, 512)]","(8, 1, 1, 512)",0.0,0.0,0.0,0.0,0.0
+mul,VECmulu,"[['VECmulu', (8, 512)]]",[],[],"{""'sub""}",{'add_'},"[(8, 1, 1, 512)]","(8, 1, 1, 512)",0.0,0.0,0.0,0.0,0.0
+size_1,misc,[],[],[],"{""'input_ids""}",{'getitem_'},"[(8, 512)]","(1,)",0.0,0.0,0.0,0.0,0.0
+getitem_4,getitem,"[['MEM', ((1,), (1,))]]",[],[],"{""'size_1""}",{'add_'},"[(1,)]","(1,)",2.483526865641276e-08,0.0,0.0,0.0,2.483526865641276e-08
+bert_embeddings_position_ids,misc,[],[],[],set(),{'getitem_'},[],"(1, 512)",0.0,0.0,0.0,0.0,0.0
+add_1,misc,[],[],[],"{""'getitem_4""}",{'getitem_'},"[(1,)]","(1,)",0.0,0.0,0.0,0.0,0.0
+getitem_5,getitem,"[['MEM', ((1, 512), (1,), (1, 512))]]",[],[],"{""'bert_embeddings_position_ids"", ""'add_1""}",{'bert_embeddings_position_embedding'},"[(1, 512), (1,)]","(1, 512)",1.2728075186411539e-05,0.0,0.0,0.0,1.2728075186411539e-05
+bert_embeddings_word_embeddings,EMBEDDING,"[['MEM', ((8, 512), (8, 512, 1024))]]",[],[],"{""'input_ids""}",{'add_'},"[(8, 512)]","(8, 512, 1024)",0.052134195963541664,0.0,0.0,0.0,0.052134195963541664
+bert_embeddings_token_type_embeddings,misc,[],[],[],"{""'expand""}",{'add_'},"[(8, 512)]","(8, 512, 1024)",0.0,0.0,0.0,0.0,0.0
+add_2,VECadd,"[['VECadd', (4096, 1024)]]",[],[],"{""'bert_embeddings_token_type_embeddings"", ""'bert_embeddings_word_embeddings""}",{'add_'},"[(8, 512, 1024), (8, 512, 1024)]","(8, 512, 1024)",0.23010843142401427,0.0,0.0,0.0,0.23010843142401427
+bert_embeddings_position_embeddings,misc,[],[],[],"{""'getitem_5""}",{'add_'},"[(1, 512)]","(1, 512, 1024)",0.0,0.0,0.0,0.0,0.0
+add_3,VECadd,"[['VECadd', (4096, 1024)]]",[],[],"{""'add_2"", ""'bert_embeddings_position_embeddings""}",{'bert_embeddings_layer_nor'},"[(8, 512, 1024), (1, 512, 1024)]","(8, 512, 1024)",0.17156523244921118,0.0,0.0,0.0,0.17156523244921118
+bert_embeddings_layer_norm,VECln,"[['VECln', (4096, 1024)]]",[],[],"{""'add_3""}",{'bert_embeddings_dropou'},"[(8, 512, 1024)]","(8, 512, 1024)",0.2646493958309293,0.0,0.0,0.0,0.2646493958309293
+bert_embeddings_dropout,misc,[],[],[],"{""'bert_embeddings_layer_norm""}","{'bert_encoder_layer_0_attention_self_quer', 'bert_encoder_layer_0_attention_self_ke', 'bert_encoder_layer_0_attention_self_valu', 'add_'}","[(8, 512, 1024)]","(8, 512, 1024)",0.0,0.0,0.0,0.0,0.0
+bert_encoder_layer_0_attention_self_query,Linear,"[['Linear', (4096, 1024, 1024)]]",[],[],"{""'bert_embeddings_dropout""}","{'size_', 'view_'}","[(8, 512, 1024)]","(8, 512, 1024)",0.6158796022646129,0.0,0.0,0.0,0.6158796022646129
+bert_encoder_layer_0_attention_self_key,Linear,"[['Linear', (4096, 1024, 1024)]]",[],[],"{""'bert_embeddings_dropout""}","{'size_', 'vie'}","[(8, 512, 1024)]","(8, 512, 1024)",0.6158796022646129,0.0,0.0,0.0,0.6158796022646129
+size_2,misc,[],[],[],"{""'bert_encoder_layer_0_attention_self_key""}",{'getitem_'},"[(8, 512, 1024)]","(1,)",0.0,0.0,0.0,0.0,0.0
+getitem_6,getitem,"[['MEM', ((1,), (1,))]]",[],[],"{""'size_2""}",{'add_'},"[(1,)]","(1,)",2.483526865641276e-08,0.0,0.0,0.0,2.483526865641276e-08
+add_4,misc,[],[],[],"{""'getitem_6""}",{'vie'},"[(1,)]","(1,)",0.0,0.0,0.0,0.0,0.0
+view,misc,[],[],[],"{""'add_4"", ""'bert_encoder_layer_0_attention_self_key""}",{'permut'},"[(8, 512, 1024), (1,)]","(8, 512, 16, 64)",0.0,0.0,0.0,0.0,0.0
+permute,misc,[],[],[],"{""'view""}",{'transpos'},"[(8, 512, 16, 64)]","(8, 16, 512, 64)",0.0,0.0,0.0,0.0,0.0
+bert_encoder_layer_0_attention_self_value,Linear,"[['Linear', (4096, 1024, 1024)]]",[],[],"{""'bert_embeddings_dropout""}","{'size_', 'view_'}","[(8, 512, 1024)]","(8, 512, 1024)",0.6158796022646129,0.0,0.0,0.0,0.6158796022646129
+size_3,misc,[],[],[],"{""'bert_encoder_layer_0_attention_self_value""}",{'getitem_'},"[(8, 512, 1024)]","(1,)",0.0,0.0,0.0,0.0,0.0
+getitem_7,getitem,"[['MEM', ((1,), (1,))]]",[],[],"{""'size_3""}",{'add_'},"[(1,)]","(1,)",2.483526865641276e-08,0.0,0.0,0.0,2.483526865641276e-08
+add_5,misc,[],[],[],"{""'getitem_7""}",{'view_'},"[(1,)]","(1,)",0.0,0.0,0.0,0.0,0.0
+view_1,misc,[],[],[],"{""'bert_encoder_layer_0_attention_self_value"", ""'add_5""}",{'permute_'},"[(8, 512, 1024), (1,)]","(8, 512, 16, 64)",0.0,0.0,0.0,0.0,0.0
+permute_1,misc,[],[],[],"{""'view_1""}",{'matmul_'},"[(8, 512, 16, 64)]","(8, 16, 512, 64)",0.0,0.0,0.0,0.0,0.0
+size_4,misc,[],[],[],"{""'bert_encoder_layer_0_attention_self_query""}",{'getitem_'},"[(8, 512, 1024)]","(1,)",0.0,0.0,0.0,0.0,0.0
+getitem_8,getitem,"[['MEM', ((1,), (1,))]]",[],[],"{""'size_4""}",{'add_'},"[(1,)]","(1,)",2.483526865641276e-08,0.0,0.0,0.0,2.483526865641276e-08
+add_6,misc,[],[],[],"{""'getitem_8""}",{'view_'},"[(1,)]","(1,)",0.0,0.0,0.0,0.0,0.0
+view_2,misc,[],[],[],"{""'add_6"", ""'bert_encoder_layer_0_attention_self_query""}",{'permute_'},"[(8, 512, 1024), (1,)]","(8, 512, 16, 64)",0.0,0.0,0.0,0.0,0.0
+permute_2,misc,[],[],[],"{""'view_2""}",{'matmu'},"[(8, 512, 16, 64)]","(8, 16, 512, 64)",0.0,0.0,0.0,0.0,0.0
+transpose,misc,[],[],[],"{""'permute""}",{'matmu'},"[(8, 16, 512, 64)]","(8, 16, 64, 512)",0.0,0.0,0.0,0.0,0.0
+matmul,BMM,"[['BMM', (128, 512, 64, 512)]]",[],[],"{""'transpose"", ""'permute_2""}",{'truedi'},"[(8, 16, 512, 64), (8, 16, 64, 512)]","(8, 16, 512, 512)",0.8985397289507091,0.0,0.0,0.0,0.8985397289507091
+truediv,VECdivu,"[['VECdivu', (65536, 512)]]",[],[],"{""'matmul""}",{'add_'},"[(8, 16, 512, 512)]","(8, 16, 512, 512)",1.0494255693629384,0.0,0.0,0.0,1.0494255693629384
+add_7,VECadd,"[['VECadd', (65536, 512)]]",[],[],"{""'mul"", ""'truediv""}",{'softma'},"[(8, 16, 512, 512), (8, 1, 1, 512)]","(8, 16, 512, 512)",1.0494892485439777,0.0,0.0,0.0,1.0494892485439777
+softmax,VECsoftmax,"[['VECsoftmax', (65536, 512)]]",[],[],"{""'add_7""}",{'bert_encoder_layer_0_attention_self_dropou'},"[(8, 16, 512, 512)]","(8, 16, 512, 512)",1.3861686456948519,0.0,0.0,0.0,1.3861686456948519
+bert_encoder_layer_0_attention_self_dropout,misc,[],[],[],"{""'softmax""}",{'matmul_'},"[(8, 16, 512, 512)]","(8, 16, 512, 512)",0.0,0.0,0.0,0.0,0.0
+matmul_1,BMM,"[['BMM', (128, 512, 512, 64)]]",[],[],"{""'permute_1"", ""'bert_encoder_layer_0_attention_self_dropout""}",{'permute_'},"[(8, 16, 512, 512), (8, 16, 512, 64)]","(8, 16, 512, 64)",1.256002695299685,0.0,0.0,0.0,1.256002695299685
+permute_3,misc,[],[],[],"{""'matmul_1""}",{'contiguou'},"[(8, 16, 512, 64)]","(8, 512, 16, 64)",0.0,0.0,0.0,0.0,0.0
+contiguous,contiguous,"[['MEM', ((8, 512, 16, 64), (8, 512, 16, 64))]]",[],[],"{""'permute_3""}","{'size_', 'view_'}","[(8, 512, 16, 64)]","(8, 512, 16, 64)",0.10416666666666667,0.0,0.0,0.0,0.10416666666666667
+size_5,misc,[],[],[],"{""'contiguous""}",{'getitem_'},"[(8, 512, 16, 64)]","(1,)",0.0,0.0,0.0,0.0,0.0
+getitem_9,getitem,"[['MEM', ((1,), (1,))]]",[],[],"{""'size_5""}",{'add_'},"[(1,)]","(1,)",2.483526865641276e-08,0.0,0.0,0.0,2.483526865641276e-08
+add_8,misc,[],[],[],"{""'getitem_9""}",{'view_'},"[(1,)]","(1,)",0.0,0.0,0.0,0.0,0.0
+view_3,misc,[],[],[],"{""'add_8"", ""'contiguous""}",{'bert_encoder_layer_0_attention_output_dens'},"[(8, 512, 16, 64), (1,)]","(8, 512, 1024)",0.0,0.0,0.0,0.0,0.0
+bert_encoder_layer_0_attention_output_dense,Linear,"[['Linear', (4096, 1024, 1024)]]",[],[],"{""'view_3""}",{'bert_encoder_layer_0_attention_output_dropou'},"[(8, 512, 1024)]","(8, 512, 1024)",0.6158796022646129,0.0,0.0,0.0,0.6158796022646129
+bert_encoder_layer_0_attention_output_dropout,misc,[],[],[],"{""'bert_encoder_layer_0_attention_output_dense""}",{'add_'},"[(8, 512, 1024)]","(8, 512, 1024)",0.0,0.0,0.0,0.0,0.0
+add_9,VECadd,"[['VECadd', (4096, 1024)]]",[],[],"{""'bert_embeddings_dropout"", ""'bert_encoder_layer_0_attention_output_dropout""}",{'bert_encoder_layer_0_attention_output_layer_nor'},"[(8, 512, 1024), (8, 512, 1024)]","(8, 512, 1024)",0.23010843142401427,0.0,0.0,0.0,0.23010843142401427
+bert_encoder_layer_0_attention_output_layer_norm,VECln,"[['VECln', (4096, 1024)]]",[],[],"{""'add_9""}","{'bert_encoder_layer_0_intermediate_dens', 'add_1'}","[(8, 512, 1024)]","(8, 512, 1024)",0.2646493958309293,0.0,0.0,0.0,0.2646493958309293
+bert_encoder_layer_0_intermediate_dense,Linear,"[['Linear', (4096, 1024, 4096)]]",[],[],"{""'bert_encoder_layer_0_attention_output_layer_norm""}",{'gel'},"[(8, 512, 1024)]","(8, 512, 4096)",2.263430505990982,0.0,0.0,0.0,2.263430505990982
+gelu,VECgelu,"[['VECgelu', (4096, 4096)]]",[],[],"{""'bert_encoder_layer_0_intermediate_dense""}",{'bert_encoder_layer_0_output_dens'},"[(8, 512, 4096)]","(8, 512, 4096)",0.5502828280441463,0.0,0.0,0.0,0.5502828280441463
+bert_encoder_layer_0_output_dense,Linear,"[['Linear', (4096, 4096, 1024)]]",[],[],"{""'gelu""}",{'bert_encoder_layer_0_output_dropou'},"[(8, 512, 4096)]","(8, 512, 1024)",2.5368283968418837,0.0,0.0,0.0,2.5368283968418837
+bert_encoder_layer_0_output_dropout,misc,[],[],[],"{""'bert_encoder_layer_0_output_dense""}",{'add_1'},"[(8, 512, 1024)]","(8, 512, 1024)",0.0,0.0,0.0,0.0,0.0
+add_10,VECadd,"[['VECadd', (4096, 1024)]]",[],[],"{""'bert_encoder_layer_0_output_dropout"", ""'bert_encoder_layer_0_attention_output_layer_norm""}",{'bert_encoder_layer_0_output_layer_nor'},"[(8, 512, 1024), (8, 512, 1024)]","(8, 512, 1024)",0.23010843142401427,0.0,0.0,0.0,0.23010843142401427
+bert_encoder_layer_0_output_layer_norm,VECln,"[['VECln', (4096, 1024)]]",[],[],"{""'add_10""}",{'getitem_1'},"[(8, 512, 1024)]","(8, 512, 1024)",0.2646493958309293,0.0,0.0,0.0,0.2646493958309293
+getitem_10,getitem,"[['MEM', ((8, 512, 1024), (8, 1024))]]",[],[],"{""'bert_encoder_layer_0_output_layer_norm""}",{'bert_pooler_dens'},"[(8, 512, 1024)]","(8, 1024)",0.05218505859375,0.0,0.0,0.0,0.05218505859375
+bert_pooler_dense,Linear,"[['Linear', (8, 1024, 1024)]]",[],[],"{""'getitem_10""}",{'bert_pooler_activatio'},"[(8, 1024)]","(8, 1024)",0.1826553780119866,0.0,0.0,0.0,0.1826553780119866
+bert_pooler_activation,VECrelu,"[['VECrelu', (8, 1024)]]",[],[],"{""'bert_pooler_dense""}",{'dropou'},"[(8, 1024)]","(8, 1024)",0.0,0.0,0.0,0.0,0.0
+dropout,misc,[],[],[],"{""'bert_pooler_activation""}",{'classifie'},"[(8, 1024)]","(8, 1024)",0.0,0.0,0.0,0.0,0.0
+classifier,Linear,"[['Linear', (8, 1024, 2)]]",[],[],"{""'dropout""}",{'outpu'},"[(8, 1024)]","(8, 2)",0.0368990731658414,0.0,0.0,0.0,0.0368990731658414
+output,output,[],[],[],"{""'classifier""}",set(),"[(8, 2)]","(8, 2)",0.0,0.0,0.0,0.0,0.0

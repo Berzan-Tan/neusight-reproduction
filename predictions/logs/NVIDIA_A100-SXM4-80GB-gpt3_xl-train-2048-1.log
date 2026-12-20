@@ -1,0 +1,12 @@
+/content/venv/lib/python3.10/site-packages/torch/overrides.py:110: UserWarning: 'has_cuda' is deprecated, please use 'torch.backends.cuda.is_built()'
+  torch.has_cuda,
+/content/venv/lib/python3.10/site-packages/torch/overrides.py:111: UserWarning: 'has_cudnn' is deprecated, please use 'torch.backends.cudnn.is_available()'
+  torch.has_cudnn,
+/content/venv/lib/python3.10/site-packages/torch/overrides.py:117: UserWarning: 'has_mps' is deprecated, please use 'torch.backends.mps.is_built()'
+  torch.has_mps,
+/content/venv/lib/python3.10/site-packages/torch/overrides.py:118: UserWarning: 'has_mkldnn' is deprecated, please use 'torch.backends.mkldnn.is_available()'
+  torch.has_mkldnn,
+/content/pred/opgraph_raw/gpt3_xl-train-2048-1.csv
+node proped
+/content/pred/opgraph/gpt3_xl-train-2048-1.csv
+E2E latency for gpt3_xl-train-2048-1 on NVIDIA_A100-SXM4-80GB.json: 3121.71 ms

@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/gpt3_xl-train-2048-1.csv
+already exists :  /content/pred/opgraph_raw/gpt3_xl-train-2048-1.csv
+/content/pred/opgraph/gpt3_xl-train-2048-1.csv
+already exists :  /content/pred/opgraph/gpt3_xl-train-2048-1.csv
+E2E latency for gpt3_xl-train-2048-1 on NVIDIA_A100_80GB_PCIe.json: 3200.33 ms

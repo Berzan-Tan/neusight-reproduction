@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/opt_13-train-2048-1.csv
+already exists :  /content/pred/opgraph_raw/opt_13-train-2048-1.csv
+/content/pred/opgraph/opt_13-train-2048-1.csv
+already exists :  /content/pred/opgraph/opt_13-train-2048-1.csv
+E2E latency for opt_13-train-2048-1 on NVIDIA_A100_80GB_PCIe.json: 1499.2 ms

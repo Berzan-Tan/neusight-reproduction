@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/switchxl4-train-512-1.csv
+already exists :  /content/pred/opgraph_raw/switchxl4-train-512-1.csv
+/content/pred/opgraph/switchxl4-train-512-1.csv
+already exists :  /content/pred/opgraph/switchxl4-train-512-1.csv
+E2E latency for switchxl4-train-512-1 on NVIDIA_A100_80GB_PCIe.json: 879.75 ms
