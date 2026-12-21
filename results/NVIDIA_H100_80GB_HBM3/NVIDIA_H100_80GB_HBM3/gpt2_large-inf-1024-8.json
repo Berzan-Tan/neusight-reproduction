@@ -1,0 +1,6 @@
+{
+    "num_layer": 36,
+    "e2e_latency": 411.9185302734375,
+    "fw_latency": 411.9185302734375,
+    "bwall_latency": 0
+}
