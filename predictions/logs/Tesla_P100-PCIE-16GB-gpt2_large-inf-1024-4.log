@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/gpt2_large-inf-1024-4.csv
+already exists :  /content/pred/opgraph_raw/gpt2_large-inf-1024-4.csv
+/content/pred/opgraph/gpt2_large-inf-1024-4.csv
+already exists :  /content/pred/opgraph/gpt2_large-inf-1024-4.csv
+E2E latency for gpt2_large-inf-1024-4 on Tesla_P100-PCIE-16GB.json: 1364.3 ms
