@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/gpt3_27-inf-2048-2.csv
+already exists :  /content/pred/opgraph_raw/gpt3_27-inf-2048-2.csv
+/content/pred/opgraph/gpt3_27-inf-2048-2.csv
+already exists :  /content/pred/opgraph/gpt3_27-inf-2048-2.csv
+E2E latency for gpt3_27-inf-2048-2 on NVIDIA_A100-SXM4-40GB.json: 1849.9 ms

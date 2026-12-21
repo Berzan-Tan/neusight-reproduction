@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/gpt2_large-inf-1024-8.csv
+already exists :  /content/pred/opgraph_raw/gpt2_large-inf-1024-8.csv
+/content/pred/opgraph/gpt2_large-inf-1024-8.csv
+already exists :  /content/pred/opgraph/gpt2_large-inf-1024-8.csv
+E2E latency for gpt2_large-inf-1024-8 on NVIDIA_A100-SXM4-40GB.json: 1179.42 ms
