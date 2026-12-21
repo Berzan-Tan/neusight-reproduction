@@ -1,0 +1,10 @@
+{
+    "Device": "P100 test D",
+    "Dev_Mem": 12,
+    "Mem_Bw": 549,
+    "Num_Sm": 56,
+    "Core_Per_SM": 64,
+    "Freq": 1380,
+    "SingleFLOPs": 9519,
+    "L2Cache": 3
+}
