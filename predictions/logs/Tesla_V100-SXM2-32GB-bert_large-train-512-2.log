@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/bert_large-train-512-2.csv
+already exists :  /content/pred/opgraph_raw/bert_large-train-512-2.csv
+/content/pred/opgraph/bert_large-train-512-2.csv
+already exists :  /content/pred/opgraph/bert_large-train-512-2.csv
+E2E latency for bert_large-train-512-2 on Tesla_V100-SXM2-32GB.json: 247.51 ms

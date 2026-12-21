@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/gpt2_large-inf-1024-8.csv
+already exists :  /content/pred/opgraph_raw/gpt2_large-inf-1024-8.csv
+/content/pred/opgraph/gpt2_large-inf-1024-8.csv
+already exists :  /content/pred/opgraph/gpt2_large-inf-1024-8.csv
+E2E latency for gpt2_large-inf-1024-8 on Tesla_V100-SXM2-32GB.json: 1433.24 ms

@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/switchxl4-inf-512-1.csv
+already exists :  /content/pred/opgraph_raw/switchxl4-inf-512-1.csv
+/content/pred/opgraph/switchxl4-inf-512-1.csv
+already exists :  /content/pred/opgraph/switchxl4-inf-512-1.csv
+E2E latency for switchxl4-inf-512-1 on Tesla_V100-SXM2-32GB.json: 343.53 ms

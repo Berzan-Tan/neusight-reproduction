@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/gpt3_xl-inf-2048-2.csv
+already exists :  /content/pred/opgraph_raw/gpt3_xl-inf-2048-2.csv
+/content/pred/opgraph/gpt3_xl-inf-2048-2.csv
+already exists :  /content/pred/opgraph/gpt3_xl-inf-2048-2.csv
+E2E latency for gpt3_xl-inf-2048-2 on Tesla_V100-SXM2-32GB.json: 2228.66 ms

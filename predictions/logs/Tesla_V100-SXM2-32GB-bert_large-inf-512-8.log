@@ -1,0 +1,8 @@
+created <_io.TextIOWrapper name='/root/.cache/neusight/%content%NeuSight%scripts%asplos%data%dataset%train%linear.csv' mode='w' encoding='UTF-8'>
+created <_io.TextIOWrapper name='/root/.cache/neusight/%content%NeuSight%scripts%asplos%data%dataset%train%bmm.csv' mode='w' encoding='UTF-8'>
+created <_io.TextIOWrapper name='/root/.cache/neusight/%content%NeuSight%scripts%asplos%data%dataset%train%vec.csv' mode='w' encoding='UTF-8'>
+/content/pred/opgraph_raw/bert_large-inf-512-8.csv
+already exists :  /content/pred/opgraph_raw/bert_large-inf-512-8.csv
+/content/pred/opgraph/bert_large-inf-512-8.csv
+already exists :  /content/pred/opgraph/bert_large-inf-512-8.csv
+E2E latency for bert_large-inf-512-8 on Tesla_V100-SXM2-32GB.json: 249.41 ms
