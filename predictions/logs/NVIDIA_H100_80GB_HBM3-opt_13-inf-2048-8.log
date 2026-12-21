@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/opt_13-inf-2048-8.csv
+already exists :  /content/pred/opgraph_raw/opt_13-inf-2048-8.csv
+/content/pred/opgraph/opt_13-inf-2048-8.csv
+already exists :  /content/pred/opgraph/opt_13-inf-2048-8.csv
+E2E latency for opt_13-inf-2048-8 on NVIDIA_H100_80GB_HBM3.json: 1407.91 ms

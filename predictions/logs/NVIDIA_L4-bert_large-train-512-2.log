@@ -1,0 +1,8 @@
+created <_io.TextIOWrapper name='/root/.cache/neusight/%content%NeuSight%scripts%asplos%data%dataset%train%linear.csv' mode='w' encoding='UTF-8'>
+created <_io.TextIOWrapper name='/root/.cache/neusight/%content%NeuSight%scripts%asplos%data%dataset%train%bmm.csv' mode='w' encoding='UTF-8'>
+created <_io.TextIOWrapper name='/root/.cache/neusight/%content%NeuSight%scripts%asplos%data%dataset%train%vec.csv' mode='w' encoding='UTF-8'>
+/content/pred/opgraph_raw/bert_large-train-512-2.csv
+already exists :  /content/pred/opgraph_raw/bert_large-train-512-2.csv
+/content/pred/opgraph/bert_large-train-512-2.csv
+already exists :  /content/pred/opgraph/bert_large-train-512-2.csv
+E2E latency for bert_large-train-512-2 on NVIDIA_L4.json: 326.79 ms

@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/switchxl4-inf-512-2.csv
+already exists :  /content/pred/opgraph_raw/switchxl4-inf-512-2.csv
+/content/pred/opgraph/switchxl4-inf-512-2.csv
+already exists :  /content/pred/opgraph/switchxl4-inf-512-2.csv
+E2E latency for switchxl4-inf-512-2 on NVIDIA_H100_80GB_HBM3.json: 163.32 ms

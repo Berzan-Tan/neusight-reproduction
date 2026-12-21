@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/opt_13-train-2048-2.csv
+already exists :  /content/pred/opgraph_raw/opt_13-train-2048-2.csv
+/content/pred/opgraph/opt_13-train-2048-2.csv
+already exists :  /content/pred/opgraph/opt_13-train-2048-2.csv
+E2E latency for opt_13-train-2048-2 on NVIDIA_H100_80GB_HBM3.json: 1014.53 ms

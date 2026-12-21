@@ -1,0 +1,5 @@
+/content/pred/opgraph_raw/bert_large-train-512-8.csv
+already exists :  /content/pred/opgraph_raw/bert_large-train-512-8.csv
+/content/pred/opgraph/bert_large-train-512-8.csv
+already exists :  /content/pred/opgraph/bert_large-train-512-8.csv
+E2E latency for bert_large-train-512-8 on NVIDIA_L4.json: 1076.55 ms
