@@ -1,0 +1,90 @@
+index, name, driver_version, memory.total [MiB], power.limit [W], clocks.max.sm [MHz]
+0, NVIDIA H100 80GB HBM3, 610.57.04, 81559 MiB, 700.00 W, 1980 MHz
+1, NVIDIA H100 80GB HBM3, 610.57.04, 81559 MiB, 700.00 W, 1980 MHz
+2, NVIDIA H100 80GB HBM3, 610.57.04, 81559 MiB, 700.00 W, 1980 MHz
+3, NVIDIA H100 80GB HBM3, 610.57.04, 81559 MiB, 700.00 W, 1980 MHz
+	[4mGPU0	GPU1	GPU2	GPU3	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	NV6	NV6	NV6	0-63,128-191	0		N/A
+GPU1	NV6	 X 	NV6	NV6	0-63,128-191	0		N/A
+GPU2	NV6	NV6	 X 	NV6	64-127,192-255	1		N/A
+GPU3	NV6	NV6	NV6	 X 	64-127,192-255	1		N/A
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+Model name:                           AMD EPYC 9554 64-Core Processor
+[2mUsing Python 3.10.22 environment at: /workspace/mgpu/venv[0m
+[1mabsl-py[0m==2.5.1
+[1maccelerate[0m==1.0.0
+[1mapex[0m @ file:///workspace/mgpu/apex/dist/apex-0.1-cp310-cp310-linux_x86_64.whl
+[1mcertifi[0m==2026.11.20
+[1mcharset-normalizer[0m==3.5.3
+[1mclick[0m==8.5.1
+[1mcloudpickle[0m==3.1.3
+[1mdefusedxml[0m==0.7.1
+[1meinops[0m==0.8.2
+[1mfilelock[0m==4.1.0
+[1mfsspec[0m==2026.9.0
+[1mgrpcio[0m==1.86.1
+[1mhf-xet[0m==1.8.2
+[1mhuggingface-hub[0m==0.36.2
+[1midna[0m==3.22
+[1mjinja2[0m==3.1.6
+[1mjoblib[0m==1.6.0
+[1mmarkdown[0m==3.10.3
+[1mmarkupsafe[0m==3.0.4
+-e /workspace/mgpu/Megatron-LM
+[1mmpmath[0m==1.3.0
+[1mnetworkx[0m==3.4.2
+-e file:///workspace/mgpu/NeuSight
+[1mninja[0m==1.13.2
+[1mnltk[0m==3.10.4
+[1mnumpy[0m==1.26.4
+[1mnvidia-cublas-cu12[0m==12.1.3.1
+[1mnvidia-cuda-cupti-cu12[0m==12.1.105
+[1mnvidia-cuda-nvrtc-cu12[0m==12.1.105
+[1mnvidia-cuda-runtime-cu12[0m==12.1.105
+[1mnvidia-cudnn-cu12[0m==8.9.2.26
+[1mnvidia-cufft-cu12[0m==11.0.2.54
+[1mnvidia-curand-cu12[0m==10.3.2.106
+[1mnvidia-cusolver-cu12[0m==11.4.5.107
+[1mnvidia-cusparse-cu12[0m==12.1.0.106
+[1mnvidia-nccl-cu12[0m==2.18.1
+[1mnvidia-nvjitlink-cu12[0m==12.9.86
+[1mnvidia-nvtx-cu12[0m==12.1.105
+[1mpackaging[0m==26.4
+[1mpandas[0m==2.3.3
+[1mpillow[0m==12.3.0
+[1mprotobuf[0m==7.37.1
+[1mpsutil[0m==7.2.2
+[1mpybind11[0m==3.1.0
+[1mpython-dateutil[0m==3.0.0
+[1mpytz[0m==2026.6
+[1mpyyaml[0m==6.0.5
+[1mregex[0m==2026.9.29
+[1mrequests[0m==2.34.2
+[1msafetensors[0m==0.8.0
+[1mscipy[0m==1.15.3
+[1msentencepiece[0m==0.2.3
+[1msetuptools[0m==69.5.1
+[1msix[0m==1.17.0
+[1msympy[0m==1.14.0
+[1mtensorboard[0m==2.22.0
+[1mtensorboard-data-server[0m==0.7.2
+[1mtokenizers[0m==0.15.2
+[1mtorch[0m==2.1.0
+[1mtorchvision[0m==0.16.0
+[1mtqdm[0m==4.70.2
+[1mtransformers[0m==4.38.1
+[1mtriton[0m==2.1.0
+[1mtyping-extensions[0m==4.16.0
+[1mtzdata[0m==2026.6
+[1murllib3[0m==2.8.1
+[1mwerkzeug[0m==3.1.9
+[1mwheel[0m==0.48.0
